@@ -24,67 +24,71 @@
         <translation>Выполнить настройку параметров ядра с помощью nconfig</translation>
     </message>
     <message>
-        <location filename="../src/conf-options-page.ui" line="153"/>
+        <location filename="../src/conf-options-page.ui" line="124"/>
         <source>Tweak kernel options prior to a build via xconfig</source>
         <translation>Выполнить настройку параметров ядра с помощью xconfig</translation>
     </message>
     <message>
-        <location filename="../src/conf-options-page.ui" line="211"/>
         <source>Disable NUMA</source>
-        <translation>Отключить NUMA</translation>
+        <translation type="vanished">Отключить NUMA</translation>
     </message>
     <message>
-        <location filename="../src/conf-options-page.ui" line="240"/>
+        <location filename="../src/conf-options-page.ui" line="153"/>
         <source>Use Modprobed-db</source>
         <translation>Использовать Modprobed-db</translation>
     </message>
     <message>
-        <location filename="../src/conf-options-page.ui" line="269"/>
+        <location filename="../src/conf-options-page.ui" line="182"/>
+        <source>Use the current kernel&apos;s config</source>
+        <translation>Использовать конфигурацию текущего ядра</translation>
+    </message>
+    <message>
+        <location filename="../src/conf-options-page.ui" line="211"/>
         <source>Enable KBUILD_CFLAGS -O3</source>
         <translation>Включить использование флага -O3</translation>
     </message>
     <message>
-        <location filename="../src/conf-options-page.ui" line="298"/>
+        <location filename="../src/conf-options-page.ui" line="240"/>
         <source>Set performance governor as default</source>
         <translation>Установить политику частот на &quot;performance&quot; по умолчанию</translation>
     </message>
     <message>
-        <location filename="../src/conf-options-page.ui" line="327"/>
+        <location filename="../src/conf-options-page.ui" line="269"/>
         <source>Enable TCP_CONG_BBR3</source>
         <translation>Включить TCP_CONG_BBR3</translation>
     </message>
     <message>
-        <location filename="../src/conf-options-page.ui" line="356"/>
+        <location filename="../src/conf-options-page.ui" line="298"/>
         <source>Running tick rate</source>
         <translation>Текущая частота таймера прерываний (tickrate)</translation>
     </message>
     <message>
-        <location filename="../src/conf-options-page.ui" line="385"/>
+        <location filename="../src/conf-options-page.ui" line="327"/>
         <source>Select tickless</source>
         <translation>Выбрать режим работы таймера прерываний (tickless)</translation>
     </message>
     <message>
-        <location filename="../src/conf-options-page.ui" line="414"/>
+        <location filename="../src/conf-options-page.ui" line="356"/>
         <source>Select preempt</source>
         <translation>Выбрать PREEMPT</translation>
     </message>
     <message>
-        <location filename="../src/conf-options-page.ui" line="646"/>
+        <location filename="../src/conf-options-page.ui" line="501"/>
         <source>Build the open NVIDIA module</source>
         <translation>Собрать модуль NVIDIA-open</translation>
     </message>
     <message>
-        <location filename="../src/conf-options-page.ui" line="721"/>
+        <location filename="../src/conf-options-page.ui" line="576"/>
         <source>Load</source>
         <translation>Загрузить</translation>
     </message>
     <message>
-        <location filename="../src/conf-options-page.ui" line="728"/>
+        <location filename="../src/conf-options-page.ui" line="583"/>
         <source>Save</source>
         <translation>Сохранить</translation>
     </message>
     <message>
-        <location filename="../src/conf-options-page.ui" line="755"/>
+        <location filename="../src/conf-options-page.ui" line="610"/>
         <source>Build kernel</source>
         <translation>Собрать ядро</translation>
     </message>
@@ -97,42 +101,40 @@
         <translation type="vanished">Включить поддержку раздельных VMA блокировок</translation>
     </message>
     <message>
-        <location filename="../src/conf-options-page.ui" line="472"/>
         <source>Enable DAMON</source>
-        <translation>Включить DAMON</translation>
+        <translation type="vanished">Включить DAMON</translation>
     </message>
     <message>
-        <location filename="../src/conf-options-page.ui" line="501"/>
+        <location filename="../src/conf-options-page.ui" line="414"/>
         <source>CPU compiler optimizations</source>
         <translation>Оптимизация для процессора</translation>
     </message>
     <message>
-        <location filename="../src/conf-options-page.ui" line="530"/>
         <source>Apply automatic CPU Optimization</source>
-        <translation>Применяйте автоматическую оптимизацию процессора</translation>
+        <translation type="vanished">Применяйте автоматическую оптимизацию процессора</translation>
     </message>
     <message>
-        <location filename="../src/conf-options-page.ui" line="559"/>
+        <location filename="../src/conf-options-page.ui" line="443"/>
         <source>Enable LTO</source>
         <translation>Включить LTO</translation>
     </message>
     <message>
-        <location filename="../src/conf-options-page.ui" line="588"/>
+        <location filename="../src/conf-options-page.ui" line="472"/>
         <source>Build the ZFS module</source>
         <translation>Собрать модуль ZFS</translation>
     </message>
     <message>
-        <location filename="../src/conf-options-page.ui" line="675"/>
+        <location filename="../src/conf-options-page.ui" line="530"/>
         <source>Include vmlinux with debug informations/symbols</source>
         <translation>Включить vmlinux с отладочной информацией/символами</translation>
     </message>
     <message>
-        <location filename="../src/conf-options-page.ui" line="443"/>
+        <location filename="../src/conf-options-page.ui" line="385"/>
         <source>Transparent Hugepages</source>
         <translation>Установить режим работы для THP (Transparent Hugepages)</translation>
     </message>
     <message>
-        <location filename="../src/conf-options-page.ui" line="748"/>
+        <location filename="../src/conf-options-page.ui" line="603"/>
         <source>Cancel</source>
         <translation>Отмена</translation>
     </message>
@@ -172,95 +174,110 @@
         <translation>Патчи</translation>
     </message>
     <message>
-        <location filename="../src/conf-window.cpp" line="484"/>
+        <location filename="../src/conf-window.cpp" line="489"/>
         <source>RC - Release Candidate</source>
-        <translation></translation>
+        <translation>RC - релиз-кандидат</translation>
     </message>
     <message>
-        <location filename="../src/conf-window.cpp" line="485"/>
+        <location filename="../src/conf-window.cpp" line="490"/>
         <source>RT - Realtime kernel</source>
-        <translation></translation>
+        <translation>RT - ядро реального времени</translation>
     </message>
     <message>
-        <location filename="../src/conf-window.cpp" line="370"/>
+        <location filename="../src/conf-window.cpp" line="390"/>
         <source>Do you want to install build packages?</source>
         <translation>Вы хотите установить собранные пакеты?</translation>
     </message>
     <message>
-        <location filename="../src/conf-window.cpp" line="482"/>
-        <source>CachyOS default Scheduler (tuned EEVDF)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../src/conf-window.cpp" line="483"/>
-        <source>BORE - Burst-Oriented Response Enhancer</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../src/conf-window.cpp" line="486"/>
-        <source>RT-Bore</source>
-        <translation></translation>
-    </message>
-    <message>
         <location filename="../src/conf-window.cpp" line="487"/>
-        <source>EEVDF</source>
-        <translation type="unfinished"></translation>
+        <source>CachyOS default Scheduler (tuned EEVDF)</source>
+        <translation>Планировщик CachyOS по умолчанию (настроенный EEVDF)</translation>
     </message>
     <message>
         <location filename="../src/conf-window.cpp" line="488"/>
-        <source>BMQ (BitMap Queue)</source>
-        <translation type="unfinished"></translation>
+        <source>BORE - Burst-Oriented Response Enhancer</source>
+        <translation>BORE - Burst-Oriented Response Enhancer</translation>
     </message>
     <message>
-        <location filename="../src/conf-window.cpp" line="563"/>
+        <location filename="../src/conf-window.cpp" line="491"/>
+        <source>LTS - Long-term support kernel</source>
+        <translation>LTS - ядро с долгосрочной поддержкой</translation>
+    </message>
+    <message>
+        <location filename="../src/conf-window.cpp" line="492"/>
+        <source>EEVDF</source>
+        <translation>EEVDF</translation>
+    </message>
+    <message>
+        <location filename="../src/conf-window.cpp" line="493"/>
+        <source>BMQ (BitMap Queue)</source>
+        <translation>BMQ (BitMap Queue)</translation>
+    </message>
+    <message>
+        <location filename="../src/conf-window.cpp" line="494"/>
+        <source>Hardened - Hardened Linux kernel</source>
+        <translation>Hardened - ядро Linux с усиленной защитой</translation>
+    </message>
+    <message>
+        <location filename="../src/conf-window.cpp" line="495"/>
+        <source>Deckify - Handheld optimized kernel</source>
+        <translation>Deckify - ядро, оптимизированное для портативных устройств</translation>
+    </message>
+    <message>
+        <location filename="../src/conf-window.cpp" line="496"/>
+        <source>Server - Server optimized kernel</source>
+        <translation>Server - ядро, оптимизированное для серверов</translation>
+    </message>
+    <message>
+        <location filename="../src/conf-window.cpp" line="618"/>
         <source>Select one or more patch files</source>
         <translation>Выберите один или несколько файлов патчей</translation>
     </message>
     <message>
-        <location filename="../src/conf-window.cpp" line="565"/>
+        <location filename="../src/conf-window.cpp" line="620"/>
         <source>Patch file (*.patch)</source>
         <translation>Файл патча (*.patch)</translation>
     </message>
     <message>
-        <location filename="../src/conf-window.cpp" line="585"/>
+        <location filename="../src/conf-window.cpp" line="640"/>
         <source>Enter URL patch</source>
         <translation>Введите URL патча</translation>
     </message>
     <message>
-        <location filename="../src/conf-window.cpp" line="586"/>
+        <location filename="../src/conf-window.cpp" line="641"/>
         <source>Patch URL:</source>
         <translation>URL патча:</translation>
     </message>
     <message>
-        <location filename="../src/conf-window.cpp" line="709"/>
+        <location filename="../src/conf-window.cpp" line="759"/>
         <source>Save file as</source>
         <translation>Сохранить файл как</translation>
     </message>
     <message>
-        <location filename="../src/conf-window.cpp" line="711"/>
-        <location filename="../src/conf-window.cpp" line="728"/>
+        <location filename="../src/conf-window.cpp" line="761"/>
+        <location filename="../src/conf-window.cpp" line="778"/>
         <source>Config file (*.toml)</source>
         <translation>Конфиг файл (*.toml)</translation>
     </message>
     <message>
-        <location filename="../src/conf-window.cpp" line="718"/>
+        <location filename="../src/conf-window.cpp" line="768"/>
         <source>Failed to save config options to file: %1</source>
         <translation>Не удалось сохранить параметры конфигурации в файл: %1</translation>
     </message>
     <message>
-        <location filename="../src/conf-window.cpp" line="726"/>
+        <location filename="../src/conf-window.cpp" line="776"/>
         <source>Load from</source>
         <translation>Загрузить из</translation>
     </message>
     <message>
-        <location filename="../src/conf-window.cpp" line="736"/>
+        <location filename="../src/conf-window.cpp" line="786"/>
         <source>Failed to load config options from file: %1</source>
         <translation>Не удалось загрузить параметры конфигурации из файла: %1</translation>
     </message>
     <message>
-        <location filename="../src/conf-window.cpp" line="772"/>
+        <location filename="../src/conf-window.cpp" line="808"/>
         <source>Config file(%1) is outdated</source>
-        <translation>Конфигурационный файл(%1) устарел</translation>
+        <translation>Конфигурационный файл (%1) устарел</translation>
     </message>
 </context>
 <context>
@@ -271,7 +288,7 @@
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/km-window.ui" line="28"/>
+        <location filename="../src/km-window.ui" line="27"/>
         <source>&lt;html&gt;
 &lt;body&gt;
 &lt;p&gt;Here you&apos;ll see information about currently installed and available Linux kernels.&lt;/p&gt;
@@ -288,71 +305,71 @@
 &lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../src/km-window.ui" line="64"/>
+        <location filename="../src/km-window.ui" line="66"/>
         <source>Choose</source>
         <translation>Выбор</translation>
     </message>
     <message>
-        <location filename="../src/km-window.ui" line="69"/>
+        <location filename="../src/km-window.ui" line="71"/>
         <source>PkgName</source>
         <translation>Имя пакета</translation>
     </message>
     <message>
-        <location filename="../src/km-window.ui" line="74"/>
+        <location filename="../src/km-window.ui" line="76"/>
         <source>Version</source>
         <translation>Версия</translation>
     </message>
     <message>
-        <location filename="../src/km-window.ui" line="79"/>
+        <location filename="../src/km-window.ui" line="81"/>
         <source>Category</source>
         <translation>Категория</translation>
     </message>
     <message>
-        <location filename="../src/km-window.ui" line="116"/>
+        <location filename="../src/km-window.ui" line="118"/>
         <source>sched-ext scheduler config</source>
         <translation>конфигурация планировщика sched-ext</translation>
     </message>
     <message>
-        <location filename="../src/km-window.ui" line="123"/>
+        <location filename="../src/km-window.ui" line="125"/>
         <source>Configure</source>
         <translation>Настроить</translation>
     </message>
     <message>
-        <location filename="../src/km-window.ui" line="137"/>
+        <location filename="../src/km-window.ui" line="139"/>
         <source>Execute</source>
         <translation>Выполнить</translation>
     </message>
     <message>
-        <location filename="../src/km-window.ui" line="130"/>
+        <location filename="../src/km-window.ui" line="132"/>
         <source>Cancel</source>
         <translation>Отменить</translation>
     </message>
     <message>
-        <location filename="../src/km-window.cpp" line="143"/>
+        <location filename="../src/km-window.cpp" line="144"/>
         <source>Failed to initialize alpm handle (%1)</source>
         <translation>Не удалось инициализировать хэндл alpm (%1)</translation>
     </message>
     <message>
-        <location filename="../src/km-window.cpp" line="156"/>
+        <location filename="../src/km-window.cpp" line="157"/>
         <source>Failed to release alpm handle (%1)</source>
         <translation>Не удалось освободить хэндл alpm (%1)</translation>
     </message>
     <message>
-        <location filename="../src/km-window.cpp" line="361"/>
+        <location filename="../src/km-window.cpp" line="363"/>
         <source>Please wait...
 Initializing kernels..</source>
         <translation>Пожалуйста, подождите...
 Инициализация ядер..</translation>
     </message>
     <message>
-        <location filename="../src/km-window.cpp" line="201"/>
+        <location filename="../src/km-window.cpp" line="203"/>
         <source>Failed to clone repository!
 Please check your internet connection and try again</source>
         <translation>Не удалось клонировать репозиторий!
 Пожалуйста, проверьте подключение к Интернету и повторите попытку</translation>
     </message>
     <message>
-        <location filename="../src/km-window.cpp" line="227"/>
+        <location filename="../src/km-window.cpp" line="229"/>
         <source>No kernels found!
 Please run `pacman -Sy` to update DB!
 This is needed for the app to work properly</source>
@@ -361,8 +378,8 @@ This is needed for the app to work properly</source>
 Это необходимо для правильной работы приложения</translation>
     </message>
     <message>
-        <location filename="../src/km-window.cpp" line="276"/>
-        <location filename="../src/km-window.cpp" line="340"/>
+        <location filename="../src/km-window.cpp" line="278"/>
+        <location filename="../src/km-window.cpp" line="342"/>
         <source>Please wait...
 We are preparing configuration window for you
 cloning PKGBUILDs..</source>
@@ -374,49 +391,32 @@ cloning PKGBUILDs..</source>
 <context>
     <name>SchedExtWindow</name>
     <message>
-        <location filename="../src/schedext-window.ui" line="17"/>
-        <source>CachyOS Configure sched-ext</source>
-        <translation></translation>
-    </message>
-    <message>
-        <location filename="../src/schedext-window.ui" line="40"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;Configure sched-ext scheduler:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;Настройка sched-ext планировщика:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;Настройка sched-ext планировщика:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../src/schedext-window.ui" line="82"/>
         <source>Select sched-ext scheduler:</source>
-        <translation>Выберите sched-ext планировщик:</translation>
+        <translation type="vanished">Выберите sched-ext планировщик:</translation>
     </message>
     <message>
-        <location filename="../src/schedext-window.ui" line="92"/>
         <source>Select scheduler profile:</source>
-        <translation>Выберите профиль планировщика:</translation>
+        <translation type="vanished">Выберите профиль планировщика:</translation>
     </message>
     <message>
-        <location filename="../src/schedext-window.ui" line="115"/>
-        <source>unknown</source>
-        <translation></translation>
-    </message>
-    <message>
-        <location filename="../src/schedext-window.ui" line="75"/>
         <source>Running sched-ext scheduler:</source>
-        <translation>Текущий sched-ext планировщик:</translation>
+        <translation type="vanished">Текущий sched-ext планировщик:</translation>
     </message>
     <message>
-        <location filename="../src/schedext-window.ui" line="122"/>
         <source>Set sched-ext extra scheduler flags:</source>
-        <translation>Установите доп. флаги для sched-ext планировщика:</translation>
+        <translation type="vanished">Установите доп. флаги для sched-ext планировщика:</translation>
     </message>
     <message>
-        <location filename="../src/schedext-window.ui" line="176"/>
         <source>Disable</source>
-        <translation>Отключить</translation>
+        <translation type="vanished">Отключить</translation>
     </message>
     <message>
-        <location filename="../src/schedext-window.ui" line="183"/>
         <source>Apply</source>
-        <translation>Применить</translation>
+        <translation type="vanished">Применить</translation>
     </message>
 </context>
 </TS>
