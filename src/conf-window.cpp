@@ -622,10 +622,12 @@ ConfWindow::ConfWindow(QWidget* parent)
         if (files.isEmpty()) { return; }
         /* clang-format on */
 
-        // Prepend 'file://' to each selected patch file.
+        // Turn each selected patch file into a 'file://' URL.
+        // Everything except the separators must be percent-encoded: curl rejects a path with spaces,
+        // cuts it at '#', and bash expands '$' as the entry ends up in double quotes in the PKGBUILD.
         std::ranges::transform(files,
             files.begin(),  // write to the same location
-            [](auto&& file_path) { return QString("file://") + std::forward<decltype(file_path)>(file_path); });
+            [](auto&& file_path) { return QString("file://") + QString::fromLatin1(QUrl::toPercentEncoding(file_path, "/")); });
 
         patches_page_ui_obj->list_widget->addItems(files);
 
