@@ -385,6 +385,10 @@ void MainWindow::on_execute() noexcept {
 }
 
 void MainWindow::on_schedext_config() noexcept {
+    // The window starts scx_loader and polls the state of the scheduler for as long as it exists.
+    if (!m_sched_window) {
+        m_sched_window = std::make_unique<scxctl::SchedExtWindow>();
+    }
     m_sched_window->show();
 }
 
