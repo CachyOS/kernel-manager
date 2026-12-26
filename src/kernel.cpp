@@ -36,20 +36,19 @@ namespace {
 static std::vector<std::string> g_aur_kernel_install_list{};  // NOLINT
 #endif
 
-static std::vector<std::string> g_kernel_install_list{};                             // NOLINT
-static std::vector<std::string> g_kernel_removal_list{};                             // NOLINT
-static const bool is_root_on_zfs = utils::exec("findmnt -ln -o FSTYPE /") == "zfs";  // NOLINT
+static std::vector<std::string> g_kernel_install_list{};  // NOLINT
+static std::vector<std::string> g_kernel_removal_list{};  // NOLINT
 
-// NOLINTNEXTLINE
-static const bool is_nvidia_card_prebuild_module = [] {
-    const auto& profile_names = utils::exec("chwd --list-installed -d 2>/dev/null | grep Name | awk '{print $4}'");
-    return std::ranges::any_of(utils::make_split_view(profile_names, '\n'), [](auto&& profile_name) { return profile_name.starts_with("nvidia-dkms"); });
-}();
-// NOLINTNEXTLINE
-static const bool is_nvidia_card_prebuild_open_module = [] {
-    const auto& profile_names = utils::exec("chwd --list-installed -d 2>/dev/null | grep Name | awk '{print $4}'");
-    return std::ranges::any_of(utils::make_split_view(profile_names, '\n'), [](auto&& profile_name) { return profile_name.starts_with("nvidia-open-dkms"); });
-}();
+// These start other programs, which is only needed once a kernel gets installed.
+bool is_root_on_zfs() noexcept {
+    static const bool res = utils::exec("findmnt -ln -o FSTYPE /") == "zfs";
+    return res;
+}
+
+bool has_chwd_profile(std::string_view prefix) noexcept {
+    static const std::string profile_names = utils::exec("chwd --list-installed -d 2>/dev/null | grep Name | awk '{print $4}'");
+    return std::ranges::any_of(utils::make_split_view(profile_names, '\n'), [prefix](auto&& profile_name) { return profile_name.starts_with(prefix); });
+}
 
 }  // namespace
 
@@ -95,7 +94,7 @@ bool Kernel::install() const noexcept {
 #endif
     const char* pkg_name    = alpm_pkg_get_name(m_pkg);
     const char* pkg_headers = alpm_pkg_get_name(m_headers);
-    if (is_root_on_zfs && m_zfs_module != nullptr) {
+    if (m_zfs_module != nullptr && is_root_on_zfs()) {
         g_kernel_install_list.emplace_back(alpm_pkg_get_name(m_zfs_module));
     }
 
@@ -114,8 +113,8 @@ bool Kernel::install() const noexcept {
     const bool is_nvidia_modules_installed      = !utils::exec("pacman -Qqs '^linux-cachyos.*-nvidia$' 2>/dev/null").empty();
     const bool is_nvidia_open_modules_installed = !utils::exec("pacman -Qqs '^linux-cachyos.*-nvidia-open$' 2>/dev/null").empty();
 
-    bool should_install_nvidia      = (is_nvidia_card_prebuild_module && m_nvidia_module != nullptr);
-    bool should_install_nvidia_open = (is_nvidia_card_prebuild_open_module && m_nvidia_open_module != nullptr);
+    bool should_install_nvidia      = (m_nvidia_module != nullptr && has_chwd_profile("nvidia-dkms"));
+    bool should_install_nvidia_open = (m_nvidia_open_module != nullptr && has_chwd_profile("nvidia-open-dkms"));
 
     if (is_nvidia_open_modules_installed && m_nvidia_open_module != nullptr) {
         should_install_nvidia_open = true;
